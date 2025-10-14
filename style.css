@@ -1,0 +1,349 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.nav {
+    padding: 20px 0 0 50px;
+
+
+
+}
+
+body {
+    background-color: black;
+    font-family: arial;
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+
+}
+
+.links {
+    display: flex;
+    padding: 10px 100px;
+    gap: 50px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+
+.nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+button {
+    border: 2px solid white;
+    border-radius: 14px;
+    height: 45px;
+    color: #ffffff;
+    background-color: black;
+    padding: 3px 16px;
+    text-align: center;
+    width: 150px;
+    font-size: 17px;
+    transition: 0.2s;
+    cursor: pointer;
+}
+
+.coding {
+    display: flex;
+
+
+}
+
+.left-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+
+    font: 30px monospace;
+
+    text-align: center;
+    font-size: 50px;
+}
+
+.info-button button a {
+    text-decoration: none;
+    color: #ffffff;
+    
+}
+
+.about-info {
+    display: flex;
+    justify-content: center;
+    color: #ffffff;
+    width: 100%;
+    margin-top: 100px;
+
+
+
+}
+
+.about {
+
+    color: rgb(207, 97, 7);
+    font-size:  1.9rem;
+    
+    display: flex;
+    
+    justify-content: center;
+      margin: 50px;
+    padding: 20px;
+    width: 50%;
+align-items: center;
+
+
+
+}
+h3{
+    border-bottom: 4px solid rgb(207, 97, 7) ;
+  
+    
+}
+
+.paragraph-info {
+    display: flex;
+    font: 18px sans-serif;
+    justify-content: center;
+    margin: 50px;
+    padding: 20px;
+    width: 50%;
+
+
+}
+
+.projects-box {
+    display: flex;
+    position: relative;
+    left: 90px;
+ align-items: center;
+    width: 100px;
+}
+
+
+.box {
+    border: 2px solid white;
+    background-color: white;
+    
+    border-radius: 0.5rem;
+    margin: 20px;
+    height: 500px;
+    width: 400px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.info-box {
+    font-weight: 1000;
+    height: 50px;
+    font-size: 30px;
+    color: rgb(207, 97, 7);
+    text-align: center;
+    font-family: monospace;
+    padding-top: 100px;
+    margin-top: 100px;
+
+
+}
+
+.projects {
+    padding: 16px;
+    word-spacing: 5px;
+
+
+
+
+}
+
+.project-title {
+    font-size: 25px;
+    color: rgb(207, 97, 7);
+
+}
+
+.project-discription {
+    font: 18px sans-serif;
+
+
+
+
+}
+
+.programming-lang {
+    display: flex;
+    font: 12px sans-serif;
+    margin: 8px 0 0;
+gap: 50px;
+
+}
+
+.arrow-right a {
+    text-align: center;
+    display: block;
+    color: #ffffff;
+    text-decoration: none;
+    margin-top: 20px;
+}
+
+.container {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.button-in {
+    margin-top: 50px;
+    height: 80px;
+}
+
+.button-in button a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.container .icons {
+    margin-top: 50px;
+    font-size: 50px;
+
+
+}
+
+.copyright {
+    text-align: center;
+    margin: 100px 0 50px 0;
+}
+
+
+
+
+.icons {
+    text-align: center;
+     color: #ffffff;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+.icons a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.copyright p {
+    color: #ffffff;
+}
+
+
+.copyright a {
+    text-decoration: none;
+    color: rgb(207, 97, 7);
+
+}
+
+hr {
+    width: 50%;
+    border-top-width: 1px;
+    margin: auto;
+}
+button:hover{
+    background-color: rgb(207, 97, 7);
+}
+.links a:hover{
+    color: rgb(207, 97, 7);
+    transition: 0.2s
+}
+.arrow-right :hover{
+    color: rgb(207, 97, 7);
+    transition: 0.2s
+}
+.icons i:hover{
+     color: rgb(207, 97, 7);
+     transition: 0.2s
+}
+
+
+.box:hover{
+    transform: scale(1.05);
+   
+}
+.iframe{
+   text-align: center;
+   margin-top: 10px;
+   padding: 10px;
+  height: 400px;
+  width: 800px;
+  
+    
+}
+@media only screen and (max-width: 600px) {
+    .coding{
+        flex-direction: column-reverse;
+    }
+    .left-info{
+        display: flex;
+       
+    }
+    .about-info{
+        flex-direction: column;
+    }
+    .projects-box{
+        flex-direction: column;
+    }
+    .right-info img {
+        width:400px;
+    }
+    .links{
+        display: none;
+    }
+    .info{
+        font-size: 31px;
+        padding: 0 10px;
+    }
+    .about{
+        margin: auto;
+        padding: 20px;
+    }
+    .paragraph-info{
+        width: auto;
+        margin: auto;
+        
+    }
+    p{
+        text-align: justify;
+       
+    }
+    .info-box{
+        margin: auto ;
+        padding:20px ;
+        
+    }
+    .icons{
+        gap: 35px;
+    }
+.copyright p{
+    text-align: center;
+}
+.box{
+    margin: 12px;
+}
+.iframe{
+    text-align: center;
+height: 400px;
+width: 400px;
+}
+
+
+    .info-box p{
+        border-bottom: 4px solid rgb(207, 97, 7);
+            width: 132px;
+            margin: auto;
+    
+}
+}
